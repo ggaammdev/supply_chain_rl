@@ -1,0 +1,52 @@
+{
+    "active_mode": "profitable",
+    "modes": {
+        "normal": {
+            "price_per_unit": 100.0,
+            "raw_material_cost": 5.0,
+            "transport_cost": 2.0,
+            "holding_cost": 0.1,
+            "stockout_penalty": 20.0,
+            "waste_penalty": 10.0,
+            "demand_dist": "poisson",
+            "demand_mean": 20,
+            "supplier_delay_prob": 0.0
+        },
+        "hard": {
+            "price_per_unit": 100.0,
+            "raw_material_cost": 5.0,
+            "transport_cost": 2.0,
+            "holding_cost": 0.15,
+            "stockout_penalty": 20.0,
+            "waste_penalty": 10.0,
+            "demand_dist": "uniform",
+            "demand_min": 5,
+            "demand_max": 35,
+            "supplier_delay_prob": 0.10
+        },
+        "low_margin": {
+            "price_per_unit": 50.0,
+            "raw_material_cost": 5.0,
+            "transport_cost": 2.0,
+            "holding_cost": 2.0,
+            "stockout_penalty": 50.0,
+            "waste_penalty": 10.0,
+            "demand_dist": "uniform",
+            "demand_min": 5,
+            "demand_max": 35,
+            "supplier_delay_prob": 0.10
+        },
+        "profitable": {
+            "price_per_unit": 70.0,
+            "raw_material_cost": 5.0,
+            "transport_cost": 2.0,
+            "holding_cost": 2.0,
+            "stockout_penalty": 20.0,
+            "waste_penalty": 10.0,
+            "demand_dist": "uniform",
+            "demand_min": 5,
+            "demand_max": 35,
+            "supplier_delay_prob": 0.10
+        }
+    }
+}
